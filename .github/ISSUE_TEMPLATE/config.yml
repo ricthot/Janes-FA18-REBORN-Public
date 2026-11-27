@@ -1,0 +1,2 @@
+# Limit the issue chooser to the supported bug report form.
+blank_issues_enabled: false
