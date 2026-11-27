@@ -1,0 +1,105 @@
+name: Bug Report
+description: Report a problem with a published Jane's F/A-18 REBORN test build.
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing Jane's F/A-18 REBORN.
+
+        **This tracker accepts bug reports only. Feature requests are not being accepted at this stage.**
+        Please check existing issues first. Provide enough detail for the problem to be reproduced.
+
+  - type: input
+    id: release
+    attributes:
+      label: REBORN release version
+      description: Copy the exact version from the GitHub Release you tested.
+      placeholder: "e.g. v0.1.0-beta.1"
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Problem description
+      description: What went wrong?
+      placeholder: Describe the problem clearly.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the mission or game mode, settings, and specific actions.
+      placeholder: |
+        1. Start ...
+        2. Select ...
+        3. Perform ...
+        4. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      description: What should have happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: What happened instead? Include any error text.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Often
+        - Sometimes
+        - Once so far
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: System and game configuration
+      description: Include Windows version, GPU, screen resolution, and relevant simulation settings. Specify 16-bit or 32-bit rendering when relevant.
+      placeholder: |
+        Windows:
+        GPU:
+        Resolution:
+        Rendering mode (if relevant):
+        Mission/game mode:
+        Other relevant settings:
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots, videos, or logs
+      description: Attach supporting evidence if available. Do not upload copyrighted original game files or sensitive information.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked existing issues for the same problem.
+          required: true
+        - label: This report describes a bug in a REBORN test release, not a feature request.
+          required: true
